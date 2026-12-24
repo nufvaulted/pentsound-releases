@@ -43,12 +43,10 @@ const phone = $('.phone'), steps = $$('.steps button');
 for (let i = 0; i < 9; i++) $('#icons').append(el('i', ''));
 const mine = el('button', '', Object.assign(new Image(), { src: 'icon.svg', alt: '' }), 'Pentsound'); mine.type = 'button';
 $('#icons').append(mine);
-// Step 4 ends on the Home Screen, and step 5 inside the app.
+// Step 4 is the Home Screen with the new icon, and step 5 inside the app.
 function step(i) {
-  clearTimeout(step.t);
   steps.forEach((s, n) => n === i ? s.setAttribute('aria-current', 'step') : s.removeAttribute('aria-current'));
-  phone.dataset.step = i === 4 ? 6 : i + 1;
-  if (i === 3) step.t = setTimeout(() => { phone.dataset.step = 5; }, 1600);
+  phone.dataset.step = i > 2 ? i + 2 : i + 1;
 }
 // On a small screen the phone is below the steps, so it is brought into view.
 steps.forEach((s, i) => s.onclick = () => { step.by = true; step(i); if (innerWidth <= 900) phone.scrollIntoView({ block: 'center' }); });
