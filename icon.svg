@@ -1,12 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe9f2"/><stop offset="1" stop-color="#ffc4dc"/></linearGradient>
-    <linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8fbd"/><stop offset="1" stop-color="#f0609c"/></linearGradient>
+    <linearGradient id="n" gradientUnits="userSpaceOnUse" x1="0" y1="100" x2="0" y2="415"><stop offset="0" stop-color="#ff8fbd"/><stop offset="1" stop-color="#f0609c"/></linearGradient>
   </defs>
   <rect width="512" height="512" rx="116" fill="url(#bg)"/>
-  <g fill="url(#n)">
-    <path d="M194 158c0-13 9-24 21-27l138-32c17-4 33 9 33 27v206h-40V196l-112 26v150h-40z"/>
-    <ellipse cx="184" cy="372" rx="54" ry="43" transform="rotate(-16 184 372)"/>
-    <ellipse cx="336" cy="334" rx="54" ry="43" transform="rotate(-16 336 334)"/>
+  <g fill="url(#n)" transform="translate(-47 -47) scale(1.18)">
+    <path d="M242 122c0-16 15-27 30-23l84 24c14 4 23 16 23 30v26c0 16-15 27-30 23l-61-17v175h-46z"/>
+    <ellipse cx="216" cy="358" rx="74" ry="58" transform="rotate(-16 216 358)"/>
   </g>
 </svg>
