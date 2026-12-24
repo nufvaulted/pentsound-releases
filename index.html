@@ -8,7 +8,7 @@
 <meta name="description" content="Play songs from Spotify, YouTube and SoundCloud in one queue. Download Pentsound for Windows.">
 <meta name="theme-color" content="#1f1019">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
-<script src="iphone.js"></script>
+<script src="iphone.js" defer></script>
 <meta name="application-name" content="Pentsound">
 <meta name="apple-mobile-web-app-title" content="Pentsound">
 <link rel="apple-touch-icon" href="icon.png">
@@ -48,7 +48,7 @@
     <h1 class="rise d1">Every song you love, in one place.</h1>
     <p class="lead rise d2">Spotify, YouTube and SoundCloud play one after another, all inside one app.</p>
     <p class="go rise d3"><a class="btn key" id="get" href="https://github.com/nufvaulted/pentsound-releases/releases/latest"><svg><use href="#down"/></svg>Download for Windows</a>
-    <a class="btn" href="#iphone"><svg><use href="#share"/></svg>Install on iPhone</a></p>
+    <a class="btn" data-app href="#iphone"><svg><use href="#share"/></svg>Install on iPhone</a></p>
     <p class="fine rise d3"><span id="version"></span>Windows 10 and 11. You need an invite code to make an account.</p>
 
     <div class="stage rise d4">
@@ -101,12 +101,13 @@
       <h2>Put Pentsound on your iPhone</h2>
       <p class="sub">It gets its own icon and opens full screen, like any other app. Tap a step to see it.</p>
       <ol class="steps">
-        <li><button type="button" aria-current="step"><i>1</i><span>Open <b>pentsound.app</b> in <b>Safari</b>. Other browsers may not add it the same way.</span></button></li>
+        <li><button type="button" aria-current="step"><i>1</i><span>Open <b>pentsound.app</b> in <b>Safari</b> on your iPhone and tap <b>Install on iPhone</b>.</span></button></li>
         <li><button type="button"><i>2</i><span>Tap the <b>Share</b> button <svg><use href="#share"/></svg> in the toolbar.</span></button></li>
         <li><button type="button"><i>3</i><span>Scroll down and tap <b>Add to Home Screen</b> <svg><use href="#add"/></svg></span></button></li>
         <li><button type="button"><i>4</i><span>Tap <b>Add</b>. Pentsound is now on your Home Screen.</span></button></li>
         <li><button type="button"><i>5</i><span>Open it, then sign up, sign in, or transfer your account from your PC.</span></button></li>
       </ol>
+      <p class="copy" id="go" hidden><a class="btn" data-app href="#iphone"><svg><use href="#share"/></svg>Install on iPhone</a></p>
       <p class="copy"><code>https://pentsound.app</code><button type="button" class="btn" id="copy">Copy link</button></p>
       <p class="soon">Pentsound is invite only for now, so you need an invite code to sign up.</p>
     </div>

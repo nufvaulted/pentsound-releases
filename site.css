@@ -152,6 +152,7 @@ h2{font-size:clamp(32px,4.6vw,52px);line-height:1.04;font-weight:800}
 .steps button:hover{background:oklch(from var(--up) l c h/.6)}
 .steps [aria-current]{background:var(--up2);color:var(--ink)}
 .steps [aria-current] i{background:var(--key);border-color:var(--key);color:var(--on)}
+.copy[hidden]{display:none!important}
 .copy{display:flex;gap:10px;margin-top:20px;padding:0 16px}
 .copy code{flex:1;min-width:0;background:var(--deep);border-radius:99px;padding:13px 20px;font:15px Consolas,Menlo,monospace;user-select:all;display:flex;align-items:center}
 .soon{color:var(--dim);font-size:15px;margin-top:16px;padding:0 16px}
