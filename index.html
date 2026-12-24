@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src https://api.github.com; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Pentsound: Spotify, YouTube and SoundCloud in one queue</title>
+<meta name="description" content="Play songs from Spotify, YouTube and SoundCloud in one queue. Download Pentsound for Windows.">
+<meta name="theme-color" content="#1f1019">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="canonical" href="https://pentsound.app/">
+<meta property="og:title" content="Pentsound">
+<meta property="og:description" content="Spotify, YouTube and SoundCloud in one queue.">
+<meta property="og:image" content="https://pentsound.app/icon.png">
+<link rel="preload" href="bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<svg hidden>
+  <symbol id="house" viewBox="0 0 24 24"><path d="M12 3.200L4 9.600V20a1 1 0 0 0 1 1h4.500v-6h5v6H19a1 1 0 0 0 1-1V9.600z" fill="currentColor"/></symbol>
+  <symbol id="search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.500"/><path d="M16 16l5 5"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></symbol>
+  <symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="4"/></symbol>
+  <symbol id="next" viewBox="0 0 24 24"><path d="M6 5v14l10-7z" fill="currentColor"/><path d="M19 5v14"/></symbol>
+  <symbol id="prev" viewBox="0 0 24 24"><path d="M18 5v14L8 12z" fill="currentColor"/><path d="M5 5v14"/></symbol>
+  <symbol id="tv" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="12" rx="2"/><path d="M8 3l4 4 4-4"/></symbol>
+  <symbol id="note" viewBox="0 0 24 24"><circle cx="7" cy="18" r="3"/><circle cx="17" cy="16" r="3"/><path d="M10 18V6l10-2v12"/></symbol>
+  <symbol id="cloud" viewBox="0 0 24 24"><path d="M7 18h11a4 4 0 0 0 .5-8A6.500 6.500 0 0 0 6 9.500 4.300 4.300 0 0 0 7 18z"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></symbol>
+  <symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="8.500" r="4"/><path d="M4.500 20c1-4 4-5.500 7.500-5.500s6.500 1.500 7.500 5.500"/></symbol>
+  <symbol id="list" viewBox="0 0 24 24"><path d="M4 6h16M4 12h12M4 18h7"/></symbol>
+  <symbol id="share" viewBox="0 0 24 24"><path d="M12 15V3M8 6.500L12 3l4 3.500M8 10H5.500v11h13V10H16"/></symbol>
+  <symbol id="add" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 8v8M8 12h8"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="M5 13l4.500 4.500L19 7"/></symbol>
+</svg>
+
+<header class="rise">
+  <a class="brand" href="#top"><img src="icon.svg" alt="" width="34" height="34">Pentsound</a>
+  <nav aria-label="Main"><a href="#features">Features</a><a href="#iphone">iPhone</a><a href="mailto:support@pentsound.app">Support</a></nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <h1 class="rise d1">Every song you love, in one place.</h1>
+    <p class="lead rise d2">Spotify, YouTube and SoundCloud play one after another, in an app that changes color with the music.</p>
+    <p class="go rise d3"><a class="btn key" id="get" href="https://github.com/nufvaulted/pentsound-releases/releases/latest"><svg><use href="#down"/></svg>Download for Windows</a>
+    <a class="btn" href="#iphone"><svg><use href="#share"/></svg>Install on iPhone</a></p>
+    <p class="fine rise d3"><span id="version"></span>Windows 10 and 11. You need an invite code to make an account.</p>
+
+    <div class="stage rise d4">
+      <div class="app" role="group" aria-label="Preview of Pentsound’s home screen. Pick a cover to play it.">
+        <div class="abar"><span class="anav"><svg><use href="#house"/></svg></span><span class="asearch"><svg><use href="#search"/></svg>What do you want to play?</span><span class="aface">P</span></div>
+        <div class="arail"><span><svg><use href="#tv"/></svg>Browse YouTube</span><span><svg><use href="#note"/></svg>Spotify</span><span><svg><use href="#cloud"/></svg>SoundCloud</span><span><svg><use href="#down"/></svg>Downloads</span><hr><b>Your library</b><i class="lst"><i class="art k3"></i>Night drive</i><i class="lst"><i class="art k6"></i>Gym, loud</i><i class="lst"><i class="art k8"></i>Sunday soup</i></div>
+        <div class="apage"><h3>Your mixes</h3><div class="cards" data-cards="0,4"></div><h3>New to you</h3><div class="cards" data-cards="4,8"></div></div>
+        <div class="aside"><i class="art big" data-art></i><b data-t></b><span data-a></span><h4>Queue</h4><ol data-queue></ol></div>
+        <div class="aplay"><i class="art" data-art></i><span class="who"><b data-t></b><span data-a></span></span><span class="keys"><svg><use href="#prev"/></svg><button type="button" class="pp" data-pp aria-label="Pause"><svg><use href="#pause"/></svg></button><svg><use href="#next"/></svg></span><span class="track"><i data-line></i></span></div>
+      </div>
+      <p class="hint">Try it: pick a cover.</p>
+    </div>
+  </section>
+
+  <section class="feat" id="features">
+    <h2 class="show">Made for how you actually listen</h2>
+    <div class="tabs show">
+      <div role="tablist" aria-label="Features" aria-orientation="vertical">
+        <button role="tab" id="t1" aria-controls="p1" aria-selected="true">Downloads</button>
+        <button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">Your profile</button>
+        <button role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1">Friends</button>
+        <button role="tab" id="t4" aria-controls="p4" aria-selected="false" tabindex="-1">Playlist import</button>
+        <button role="tab" id="t5" aria-controls="p5" aria-selected="false" tabindex="-1">Colors</button>
+      </div>
+      <div class="panel" role="tabpanel" id="p1" aria-labelledby="t1" tabindex="0">
+        <div><h3>Save songs right from the app</h3><p>Paste a YouTube link, or pick Download from a song’s menu. Choose MP3 up to 320 kbps, or video up to 4K, and the folder it goes to.</p></div>
+        <div class="demo dl"><div><i class="art k2"></i><span><b>Paper Lanterns</b>MP3, 320 kbps<i class="prog"><i class="w1"></i></i></span><em>Saving</em></div><div><i class="art k5"></i><span><b>Copper Sky (live)</b>MP4, 1080p<i class="prog"><i class="w2"></i></i></span><em>Saving</em></div><div><i class="art k7"></i><span><b>Half Asleep</b>MP3, 320 kbps</span><em class="ok"><svg><use href="#check"/></svg>Saved</em></div></div>
+      </div>
+      <div class="panel" role="tabpanel" id="p2" aria-labelledby="t2" tabindex="0" hidden>
+        <div><h3>A profile that sounds like you</h3><p>Show off up to five favorite albums and five favorite songs. Add a banner, a moving GIF picture and a song that plays when people visit.</p></div>
+        <div class="demo prof"><div class="ban"><span class="pf">P</span><span><b>Penny</b>Online</span></div><div class="nums"><span><b>4,210</b>Minutes listened</span><span><b>1,184</b>Songs played</span><span><b>23</b>Friends</span></div><small>Favorite albums</small><div class="favs"><i class="art k1"></i><i class="art k4"></i><i class="art k6"></i><i class="art k7"></i><i class="art k3"></i></div></div>
+      </div>
+      <div class="panel" role="tabpanel" id="p3" aria-labelledby="t3" tabindex="0" hidden>
+        <div><h3>See what your friends are into</h3><p>Add friends, look through what they’ve been playing, and post your own MP3s and MP4s. You can keep your activity and friends list private.</p></div>
+        <div class="demo ppl"><div><span class="pf f1">M</span><span><b>Marlowe</b>Played Copper Sky</span><em>2 min ago</em></div><div><span class="pf f2">J</span><span><b>Juniper</b>Posted a new song</span><em>1 hr ago</em></div><div><span class="pf f3">T</span><span><b>Tobias</b>Wants to be friends</span><em class="acc">Accept</em></div></div>
+      </div>
+      <div class="panel" role="tabpanel" id="p4" aria-labelledby="t4" tabindex="0" hidden>
+        <div><h3>Bring your playlists along</h3><p>Paste the link of a public Spotify playlist. Pentsound finds the songs and builds the same playlist for you, no Premium needed.</p></div>
+        <div class="demo imp"><p class="url">open.spotify.com/playlist/…</p><div><svg><use href="#check"/></svg><b>Paper Lanterns</b></div><div><svg><use href="#check"/></svg><b>Night Bus Home</b></div><div><svg><use href="#check"/></svg><b>Half Asleep</b></div><div class="more">Finding 41 more songs</div></div>
+      </div>
+      <div class="panel" role="tabpanel" id="p5" aria-labelledby="t5" tabindex="0" hidden>
+        <div><h3>It wears the color of the song</h3><p>Pentsound takes its colors from the cover that’s playing. Prefer one look? Pick a color or mix your own gradient. Try one on this page.</p></div>
+        <div class="demo sw" id="swatches"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ios" id="iphone">
+    <div class="show">
+      <h2>Put Pentsound on your iPhone</h2>
+      <p class="sub">It gets its own icon and opens full screen, like any other app. Tap a step to see it.</p>
+      <ol class="steps">
+        <li><button type="button" aria-current="step"><i>1</i><span>Open <b>pentsound.app</b> in <b>Safari</b>. Other browsers may not add it the same way.</span></button></li>
+        <li><button type="button"><i>2</i><span>Tap the <b>Share</b> button <svg><use href="#share"/></svg> in the toolbar.</span></button></li>
+        <li><button type="button"><i>3</i><span>Scroll down and tap <b>Add to Home Screen</b> <svg><use href="#add"/></svg></span></button></li>
+        <li><button type="button"><i>4</i><span>Tap <b>Add</b>. Pentsound is now on your Home Screen.</span></button></li>
+        <li><button type="button"><i>5</i><span>Open it and enter the code from your PC to bring your account over.</span></button></li>
+      </ol>
+      <p class="copy"><code>https://pentsound.app</code><button type="button" class="btn" id="copy">Copy link</button></p>
+      <p class="soon">The iPhone app isn’t open yet. These steps will work as soon as it is.</p>
+    </div>
+    <div class="phone show" data-step="1" role="group" aria-label="What the phone shows at this step">
+      <div class="scr">
+        <div class="stat"><span>9:41</span><u></u></div>
+        <div class="web"><img src="icon.svg" alt="" width="64" height="64"><b>Every song you love, in one place.</b><span class="pill">Install on iPhone</span><div class="tool"><span class="adr">pentsound.app</span><svg class="tap2"><use href="#share"/></svg></div></div>
+        <div class="sheet"><div class="shead"><img src="icon.svg" alt="" width="40" height="40"><span><b>Pentsound</b>pentsound.app</span></div><p>Copy</p><p>Add Bookmark</p><p>Find on Page</p><p class="hot">Add to Home Screen<svg><use href="#add"/></svg></p></div>
+        <div class="conf"><div class="ctop"><span>Cancel</span><b>Add to Home Screen</b><span class="hot">Add</span></div><div class="shead"><img src="icon.svg" alt="" width="54" height="54"><span><b>Pentsound</b>https://pentsound.app</span></div></div>
+        <div class="homes"><div class="grid" id="icons"></div><div class="dock"><i class="g1"></i><i class="g2"></i><i class="g3"></i><i class="g4"></i></div></div>
+        <div class="mob"><div class="msearch"><svg><use href="#search"/></svg>Search<span class="aface">P</span></div><h3>Your mixes</h3><div class="cards" data-cards="0,3"></div><h3>New to you</h3><div class="cards" data-cards="4,7"></div><div class="mbar"><i class="art" data-art></i><span class="who"><b data-t></b><span data-a></span></span><button type="button" class="pp" data-pp aria-label="Pause"><svg><use href="#pause"/></svg></button></div><div class="mtabs"><span class="on"><svg><use href="#house"/></svg>Home</span><span><svg><use href="#list"/></svg>Library</span><span><svg><use href="#user"/></svg>Profile</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="win show">
+    <img src="icon.svg" alt="" width="84" height="84">
+    <h2>Got an invite code?</h2>
+    <p>Download Pentsound, open the file and make your account. If Windows shows “Windows protected your PC”, choose <b>More info</b>, then <b>Run anyway</b>. That’s because Pentsound is new and doesn’t have a paid Windows certificate yet.</p>
+    <p class="go"><a class="btn key" id="get2" href="https://github.com/nufvaulted/pentsound-releases/releases/latest"><svg><use href="#down"/></svg>Download for Windows</a></p>
+  </section>
+</main>
+<footer><p>Pentsound is independent. It isn’t made or endorsed by Spotify, YouTube, SoundCloud or Apple. Only download what you have the right to keep.</p><p><a href="mailto:support@pentsound.app">support@pentsound.app</a></p></footer>
+<script src="site.js"></script>
+</body>
+</html>
